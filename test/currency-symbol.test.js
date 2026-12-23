@@ -23,6 +23,10 @@ describe('currency-symbol', () => {
       assert.equal(getSymbolFromCurrency('eur'), '€');
     });
 
+    it('should return Ӿ when XNO (Nano) is provided', () => {
+      assert.equal(getSymbolFromCurrency('XNO'), 'Ӿ');
+    });
+
     it('should return undefined when code is non-existent', () => {
       assert.equal(getSymbolFromCurrency('NON-EXISTENT-CODE'), undefined);
     });
