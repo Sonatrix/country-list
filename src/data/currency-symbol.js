@@ -222,6 +222,7 @@ const currencySymbolMap = [
   { symbol: 'FCFA', name: 'CFA Franc BEAC', code: 'XAF', number: '950' },
   { symbol: 'Ƀ', name: '', code: 'XBT', number: '' },
   { symbol: '$', name: 'East Caribbean Dollar', code: 'XCD', number: '951' },
+  { symbol: 'Ӿ', name: '', code: 'XNO', number: '' },
   { symbol: 'CFA', name: 'CFA Franc BCEAO', code: 'XOF', number: '952' },
   { symbol: '₣', name: 'CFP Franc', code: 'XPF', number: '953' },
   { symbol: 'Sucre', name: 'Sucre', code: 'XSU', number: '994' },
